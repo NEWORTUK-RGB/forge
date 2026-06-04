@@ -1,0 +1,52 @@
+﻿FORGE Elite Coaching - Netlify Deployment Checklist
+
+Deploy this zip or the full outputs folder.
+
+Main files:
+  index.html
+  FORGE-Elite-Coaching-CRO-Optimized.html
+  thank-you.html
+  netlify.toml
+  _headers
+  netlify/functions/forge-intelligence.js
+
+Application form:
+  The form uses Netlify Forms, not FormSubmit.
+  Customers submit the form and should redirect to:
+    /thank-you.html
+
+Email notifications:
+  After the first live submission, open your Netlify site dashboard.
+  Go to Forms > forge-coaching-application.
+  Add an email notification to:
+    new.ort.uk@gmail.com
+
+FORGE Intelligence AI:
+  The frontend calls:
+    /.netlify/functions/forge-intelligence
+
+  In Netlify, add this environment variable:
+    OPENAI_API_KEY = your OpenAI API key
+
+  Optional environment variable:
+    OPENAI_MODEL = gpt-4.1-mini
+
+If Premium Coaching Intelligence does not respond:
+  1. Confirm this folder was deployed with netlify/functions/forge-intelligence.js included.
+  2. Confirm OPENAI_API_KEY exists in Netlify environment variables.
+  3. Trigger a fresh deploy after adding the key.
+  4. Test the function at /.netlify/functions/forge-intelligence. A GET request should say Method not allowed; that means the function exists.
+
+Final tests after deployment:
+  1. Open the deployed homepage.
+  2. Submit a test coaching application.
+  3. Confirm it redirects to /thank-you.html.
+  4. Confirm the submission appears in Netlify Forms.
+  5. Add the email notification to new.ort.uk@gmail.com.
+  6. Add OPENAI_API_KEY and redeploy.
+  7. Test FORGE Intelligence.
+
+Subscription-only AI access:
+  Add this Netlify environment variable:
+    FORGE_AI_ACCESS_CODE = your private paid-subscriber code
+  Give this code only to paying subscribers after payment/manual approval.

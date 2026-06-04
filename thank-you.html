@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<title>Application Received | FORGE Elite Coaching</title>
+<style>
+:root {
+  --gold:#C8973A;
+  --ink:#080807;
+  --ink-2:#111110;
+  --cream:#F2EDE4;
+  --silver:#a8a8a2;
+  --ash:#6b6b66;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+  min-height:100vh;
+  background:
+    linear-gradient(135deg, rgba(8,8,7,0.96), rgba(17,17,16,0.94)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=2200&q=90&auto=format') center/cover;
+  color:var(--cream);
+  font-family: Arial, sans-serif;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px 18px;
+}
+.panel {
+  width:min(760px, 100%);
+  background:rgba(8,8,7,0.9);
+  border:1px solid rgba(200,151,58,0.38);
+  border-radius:6px;
+  padding:42px;
+  box-shadow:0 24px 80px rgba(0,0,0,0.55);
+}
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+h1 {
+  font-size:clamp(34px, 7vw, 58px);
+  line-height:1;
+  margin-bottom:18px;
+  font-family: Georgia, serif;
+  font-weight:500;
+}
+p {
+  color:var(--silver);
+  font-size:16px;
+  line-height:1.75;
+  margin-bottom:18px;
+}
+.steps {
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:10px;
+  margin:28px 0;
+}
+.step {
+  border:1px solid rgba(200,151,58,0.25);
+  background:rgba(200,151,58,0.07);
+  padding:16px;
+}
+.step strong {
+  display:block;
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-bottom:8px;
+}
+.step span {
+  color:var(--silver);
+  font-size:13px;
+  line-height:1.55;
+}
+.note {
+  color:var(--ash);
+  font-size:13px;
+  border-top:1px solid rgba(200,151,58,0.18);
+  padding-top:18px;
+}
+a {
+  display:inline-flex;
+  margin-top:8px;
+  background:var(--gold);
+  color:var(--ink);
+  padding:14px 22px;
+  text-decoration:none;
+  text-transform:uppercase;
+  letter-spacing:1.5px;
+  font-size:12px;
+  font-weight:800;
+}
+@media (max-width:640px) {
+  .panel { padding:30px 22px; }
+  .steps { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+  <main class="panel">
+    <div class="eyebrow">Application Received</div>
+    <h1>Thank you. Your enquiry has been sent.</h1>
+    <p>Your FORGE Elite Coaching application has been received securely. We review enquiries manually and usually reply within 24 hours.</p>
+    <div class="steps">
+      <div class="step"><strong>1. Review</strong><span>We check your goal, service choice, and whether FORGE is the right fit.</span></div>
+      <div class="step"><strong>2. Reply</strong><span>Check your inbox and spam folder for the next step from the FORGE team.</span></div>
+      <div class="step"><strong>3. Assessment</strong><span>No payment is needed yet. If approved, we book your free assessment first.</span></div>
+    </div>
+    <p class="note">FORGE Intelligence access codes are sent only after approval and payment. Do not send medical records, emergency details, passwords, or card details by email or form.</p>
+    <a href="/">Return to Website</a>
+  </main>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'forge_form_thank_you_view',
+      page_path: window.location.pathname,
+      timestamp: new Date().toISOString()
+    });
+  </script>
+</body>
+</html>
